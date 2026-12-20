@@ -33,12 +33,12 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@types/node": "26.6.6",
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "26.6.12",
     "esbuild": "0.28.2",
     "typescript": "7.0.2"
   },
   "optionalDependencies": {
-    "@napi-rs/keyring": "2.1.2"
+    "@napi-rs/keyring": "2.1.3"
   }
 }
